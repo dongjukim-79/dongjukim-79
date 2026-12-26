@@ -1,0 +1,30 @@
+# 울산대학교 업무를 덜어 주는 도구들
+
+울산대학교 교직원의 업무를 돕는 도구를 만들어 공개합니다. 이름을 누르면 설명과 내려받기가 있는 저장소로 갑니다.
+
+## 행정 업무 자동화
+
+| 도구 | 하는 일 |
+|---|---|
+| **[UWIN MCP](https://github.com/dongjukim-79/uwin-mcp-dist)** | UWIN ERP 업무를 AI 앱에 말로 시키는 자동화 도구 — 품의·예산·출장 등 저장까지<br>[▶ 소개 페이지](https://dongjukim-79.github.io/uwin-mcp-dist/intro.html) |
+| **[행사의 여왕](https://github.com/dongjukim-79/UOU_Event_Helper)** | 학교 행사(세미나·공유회·경진대회)의 행정 산출물을 계획부터 결과보고까지 만드는 로컬 웹앱 |
+| **[주차등록 자동화 도우미](https://github.com/dongjukim-79/uou-parking-helper)** | QR로 모은 행사 참석자 차량번호를 nicepark 웹할인시스템에 일괄 등록하는 프로그램<br>[▶ 소개 페이지](https://dongjukim-79.github.io/uou-parking-helper/) |
+
+## AI 검색·개인정보 보호
+
+| 도구 | 하는 일 |
+|---|---|
+| **[울산대 규정 MCP](https://github.com/dongjukim-79/uou-rule-mcp)** | 울산대학교 현행 규정 전체를 AI에서 조문 근거로 검색·인용하는 MCP 서버<br>[▶ 소개 페이지](https://dongjukim-79.github.io/uou-rule-mcp/) |
+| **[가명화 MCP](https://github.com/dongjukim-79/pseudonymizer-mcp)** | 생성형 AI로 민감자료를 다룰 때 개인정보를 내 PC에서 가역 가명화하는 엔진 + MCP 서버<br>[▶ 소개 페이지](https://dongjukim-79.github.io/pseudonymizer-mcp/) |
+
+## 울산대 디자인
+
+| 도구 | 하는 일 |
+|---|---|
+| **[UOU 디자인 문법 (정본)](https://github.com/dongjukim-79/uou-design-md)** | 울산대 업무용 화면·문서·홍보물 디자인 규칙(DESIGN-UOU.md)과 학교 로고 SVG |
+| **[UOU 디자인 문법 · 울리니 공식형](https://github.com/dongjukim-79/uou-design-ulrinee-classic)** | 정본 디자인 문법 + 공식 마스코트 울리니(공식형) |
+| **[UOU 디자인 문법 · 울리니 모던형](https://github.com/dongjukim-79/uou-design-ulrinee-modern)** | 모던형 디자인 문법 + 공식 마스코트 울리니 |
+
+개인이 만들어 공개한 것으로, 울산대학교의 공식 서비스가 아닙니다. 사용 조건은 각 저장소의 안내를 따릅니다.
+
+<!-- 이 글은 도구 목록 원본(family.json)에서 만든다. 여기서 직접 고치지 않는다. -->
