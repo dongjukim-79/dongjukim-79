@@ -3,7 +3,7 @@
 울산대학교 교직원의 업무를 돕는 도구를 만들어 공개합니다. 이름을 누르면 설명과 내려받기가 있는 저장소로 갑니다.
 
 <p>
-<a href="https://github.com/dongjukim-79/uwin-mcp-dist"><img src="https://dongjukim-79.github.io/uou-design-md/assets/family/uwin.png" width="270" alt="품의를 말로 올리고 싶다면 — UWIN MCP"></a>
+<a href="https://github.com/dongjukim-79/uwin-mcp-dist"><img src="https://dongjukim-79.github.io/uou-design-md/assets/family/uwin.png" width="270" alt="업무를 말로 자동화하고 싶다면 — UWIN MCP"></a>
 <a href="https://github.com/dongjukim-79/uou-rule-mcp"><img src="https://dongjukim-79.github.io/uou-design-md/assets/family/rule.png" width="270" alt="규정 조문을 바로 찾고 싶다면 — 울산대 규정 MCP"></a>
 <a href="https://github.com/dongjukim-79/pseudonymizer-mcp"><img src="https://dongjukim-79.github.io/uou-design-md/assets/family/pseudo.png" width="270" alt="AI에 명단을 넣기 불안하다면 — 가명화 MCP"></a>
 <a href="https://github.com/dongjukim-79/UOU_Event_Helper"><img src="https://dongjukim-79.github.io/uou-design-md/assets/family/event.png" width="270" alt="행사 서류가 산더미라면 — 행사의 여왕"></a>
